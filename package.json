@@ -1,0 +1,16 @@
+{
+  "name": "backend-mal",
+  "version": "1.0.0",
+  "description": "this is tembogs",
+  "license": "ISC",
+  "author": "Tembogs",
+  "type": "module",
+  "main": "lot.js",
+  "scripts": {
+    "justify": "nodemon ./lot.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
